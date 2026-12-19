@@ -41,7 +41,7 @@ I see Accenture as an organization where I can learn from experienced profession
 ### Recent projects 
 
 1. Dabur India – AI-led digital transformation
-August 2026
+
 - Accenture entered a multi-year collaboration with Dabur.
 - Building a unified data platform and AI-powered dashboards.
 - Using Generative AI assistants to help employees access business insights.
@@ -53,3 +53,8 @@ November 2026
 - Accenture is helping transform the company's Order-to-Cash process using agentic AI.
 - The goal is to improve order processing, customer service, invoicing, and payment collection.
 - AI connects finance, customer service, and supply chain workflows.
+
+
+### Accenture's tagline is:
+"Let there be change."
+Meaning: Accenture encourages organizations to embrace change, adopt new technologies, innovate, and transform businesses to create a better future.

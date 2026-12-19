@@ -24,7 +24,7 @@ An object is an instance of a class that has its own state and behavior.
 There are four major principles of object-oriented programming:
 
 ### 2.1 Encapsulation
-Definition: Encapsulation is the process of wrapping data (variables) and methods into a single unit (class) and restricting direct access to the data.
+Definition: Encapsulation is the process of wrapping data (variables) and methods into a single unit (class) and restricting direct access to the data.(using access specifiers)
 
 In simple words: Data hiding and controlled access.
 

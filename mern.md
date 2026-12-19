@@ -7,7 +7,7 @@ It consists of four technologies:
 3. React.js: Frontend JavaScript library used to build interactive user interfaces.
 4. Node.js: JavaScript runtime used to execute JavaScript on the server.
 
-### Topic 2: REST API
+### Topic 2: REST API (representational state)
 1. What is an API?
 An API (Application Programming Interface) allows two software applications to communicate with each other.
 

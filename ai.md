@@ -160,7 +160,12 @@ Can be useful for complex sequences	Can be computationally efficient
 Applications: Speech recognition, time-series forecasting and sequence processing.
 
 ###### 5. Transformers – The Most Important Architecture for Modern AI
-Definition: Transformer is a neural network architecture introduced in the 2017 paper Attention Is All You Need by researchers at Google. It uses a mechanism called Self-Attention to understand relationships between different words or tokens in a sequence and process them efficiently, without relying on traditional recurrence like RNNs.
+Definition:"Transformers are a deep learning architecture introduced in the 2017 research paper Attention Is All You Need. They use a mechanism called self-attention to understand relationships between different words in a sentence. Unlike traditional RNNs, Transformers can process input tokens in parallel during training, making them highly efficient for large-scale language modeling. They form the foundation of modern LLMs such as GPT."
+
+Remember these three keywords:
+- Self-Attention
+- Positional Encoding
+- Parallel Processing
 
 In simple words: A Transformer helps a computer understand how words in a sentence are related to each other, even when they are far apart.
 
@@ -516,3 +521,6 @@ Higher is the temperature more is the creativity.
 
 system prompt:
 <!-- The system instruction is: you are a helpful Indian e-governance assistant; use the provided context. Her latest user content has a RELEVANT DATA block: scheme name, description, benefits, official link. -->
+
+
+Self Attention in Transformers - It is a mechanism used in transfomer models that allows model to understand the relationship and importance of different words in a sentence by looking at all words together.  
